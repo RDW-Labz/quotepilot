@@ -1,0 +1,37 @@
+{
+  "name": "QuotePilot",
+  "description": "Instant professional quotes for contractors. Generates a sendable quote (materials, labor, margin, tax) from a job description.",
+  "url": "https://quotepilot.app",
+  "provider": {
+    "organization": "RDW Labz",
+    "url": "https://rdwlabz.com"
+  },
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false
+  },
+  "skills": [
+    {
+      "id": "generate_quote",
+      "name": "Generate Quote",
+      "description": "Generate a professional customer quote for a job. Returns subtotal, labor, margin, tax, and total.",
+      "tags": ["quotes", "contracting", "estimating", "trades"]
+    },
+    {
+      "id": "list_trades",
+      "name": "List Trades",
+      "description": "List available trade profiles with labor rates.",
+      "tags": ["trades", "labor"]
+    },
+    {
+      "id": "list_catalog",
+      "name": "List Catalog",
+      "description": "List the common materials catalog.",
+      "tags": ["materials", "catalog"]
+    }
+  ],
+  "mcp": {
+    "server": "https://github.com/RDW-Labz/quotepilot",
+    "transport": "stdio"
+  }
+}

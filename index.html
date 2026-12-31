@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QuotePilot — Win jobs, get paid fast</title>
+<meta name="description" content="QuotePilot turns a job description into a professional customer quote in minutes. Built for contractors — and the AI agents that serve them.">
+<style>
+  :root{--bg:#0b0e14;--panel:rgba(255,255,255,.055);--line:rgba(255,255,255,.10);--text:#e9edf4;--muted:#98a2b3;--accent:#ff8a3d;--teal:#39d0c3}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--text);
+    background:radial-gradient(900px 520px at 88% -12%,rgba(255,138,61,.18),transparent 62%),radial-gradient(760px 460px at -8% 112%,rgba(57,208,195,.13),transparent 60%),var(--bg);
+    min-height:100vh;padding:24px;line-height:1.5}
+  .wrap{max-width:960px;margin:0 auto}
+  .glass{background:var(--panel);border:1px solid var(--line);border-radius:18px;backdrop-filter:blur(14px)}
+  header{display:flex;align-items:center;justify-content:space-between;padding:16px 22px;margin-bottom:22px}
+  .brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:20px}
+  .logo{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,var(--accent),#ff5470);display:grid;place-items:center;color:#16090a;font-size:17px}
+  .btn{display:inline-block;padding:12px 20px;border-radius:12px;font-weight:700;text-decoration:none;border:none;cursor:pointer;font-size:15px}
+  .btn-primary{background:linear-gradient(135deg,var(--accent),#ffb03d);color:#1a0d02}
+  .btn-ghost{background:var(--panel-strong,rgba(255,255,255,.07));color:var(--text);border:1px solid var(--line)}
+  .hero{text-align:center;padding:48px 24px}
+  .hero h1{font-size:42px;line-height:1.1;margin-bottom:14px}
+  .hero h1 span{color:var(--accent)}
+  .hero p{font-size:18px;color:var(--muted);max-width:620px;margin:0 auto 26px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:26px 0}
+  .card{padding:20px}
+  .card h3{font-size:16px;margin-bottom:8px}
+  .card p{font-size:14px;color:var(--muted)}
+  .plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:26px 0}
+  .plan{padding:24px;text-align:center}
+  .plan .price{font-size:36px;font-weight:800;margin:8px 0}
+  .plan .price small{font-size:14px;color:var(--muted);font-weight:400}
+  .plan ul{list-style:none;font-size:14px;color:var(--muted);margin:14px 0;text-align:left}
+  .plan ul li{padding:5px 0}
+  .agent{padding:24px;margin:26px 0;border:1px solid rgba(57,208,195,.3);background:rgba(57,208,195,.06)}
+  .agent h2{color:var(--teal);font-size:20px;margin-bottom:10px}
+  .agent code{background:rgba(0,0,0,.35);padding:2px 7px;border-radius:6px;font-size:13px}
+  footer{text-align:center;padding:24px;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="glass">
+    <div class="brand"><div class="logo">Q</div>QuotePilot</div>
+    <a class="btn btn-primary" href="#pricing">Get started</a>
+  </header>
+
+  <section class="hero">
+    <h1>Win jobs.<br><span>Get paid fast.</span></h1>
+    <p>QuotePilot turns a job description into a clean, professional customer quote in minutes — materials, labor, margin, and tax, ready to send.</p>
+    <a class="btn btn-primary" href="#pricing">Start free</a>
+  </section>
+
+  <div class="grid">
+    <div class="card glass"><h3>⚡ Instant quotes</h3><p>Describe the job, get a sendable quote. No spreadsheets, no guesswork.</p></div>
+    <div class="card glass"><h3>💰 Real margins</h3><p>Trade-aware labor rates and margin built in. Price like a pro.</p></div>
+    <div class="card glass"><h3>🤖 Agent-ready</h3><p>Call QuotePilot from your AI agent via MCP and auto-quote for your customers.</p></div>
+  </div>
+
+  <section class="agent glass">
+    <h2>For AI agents</h2>
+    <p>QuotePilot ships an MCP server. Add it to your agent and it can generate quotes on the fly:</p>
+    <p style="margin-top:10px"><code>generate_quote(trade, customer, job, items)</code> → formatted quote with totals.</p>
+    <p style="margin-top:10px"><code>list_trades()</code> · <code>list_catalog()</code></p>
+    <p style="margin-top:14px"><a class="btn btn-ghost" href="https://github.com/RDW-Labz/quotepilot">View on GitHub</a></p>
+  </section>
+
+  <section id="pricing" class="plans">
+    <div class="plan glass"><h3>Free</h3><div class="price">$0<small>/mo</small></div>
+      <ul><li>10 quotes / month</li><li>Web quote builder</li><li>PDF export</li></ul>
+      <a class="btn btn-ghost" href="mailto:hello@quotepilot.app">Sign up</a></div>
+    <div class="plan glass"><h3>Pro</h3><div class="price">$12<small>/mo</small></div>
+      <ul><li>Unlimited quotes</li><li>Trade profiles</li><li>API key</li></ul>
+      <a class="btn btn-primary" href="https://square.link/u/v3ja54wC">Get Pro</a></div>
+    <div class="plan glass"><h3>Studio</h3><div class="price">$29<small>/mo</small></div>
+      <ul><li>Everything in Pro</li><li>Multi-user</li><li>Priority support</li></ul>
+      <a class="btn btn-primary" href="https://square.link/u/c5eGJXOg">Get Studio</a></div>
+  </section>
+
+  <footer>QuotePilot · a RDW Labz product · payments by Square</footer>
+</div>
+</body>
+</html>

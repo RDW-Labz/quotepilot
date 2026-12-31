@@ -1,0 +1,19 @@
+# QuotePilot
+> Instant professional quotes for contractors — and the AI agents that serve them.
+
+QuotePilot turns a job description into a clean, sendable customer quote: materials, labor, margin, and tax, using trade-aware rates.
+
+## For AI agents
+QuotePilot ships an MCP server. Add it to your agent and it can generate quotes on the fly.
+
+- MCP server: https://github.com/RDW-Labz/quotepilot
+- Tools: `generate_quote`, `list_trades`, `list_catalog`
+
+## Pricing
+- Free: $0/mo (10 quotes)
+- Pro: $12/mo (unlimited, API key)
+- Studio: $29/mo (multi-user)
+
+## Links
+- Landing: https://quotepilot.app
+- GitHub: https://github.com/RDW-Labz/quotepilot
